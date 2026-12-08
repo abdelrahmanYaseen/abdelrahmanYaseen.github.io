@@ -1,7 +1,988 @@
 {
-  "generated": "2026-12-08T07:38:49.595Z",
-  "count": 228,
+  "generated": "2026-12-08T19:45:31.339Z",
+  "count": 209,
   "events": [
+    {
+      "id": "ci41587296",
+      "magnitude": 1.3,
+      "depth": 8,
+      "lat": 34.052,
+      "lon": -117.536,
+      "place": "6 km NW of Glen Avon, CA",
+      "time": "2026-12-08T19:41:48.060Z"
+    },
+    {
+      "id": "nn00927962",
+      "magnitude": 3.1,
+      "depth": 10,
+      "lat": 39.305,
+      "lon": -119.064,
+      "place": "18 km SE of Silver Springs, Nevada",
+      "time": "2026-12-08T19:36:36.978Z"
+    },
+    {
+      "id": "aka2026yhhuuq",
+      "magnitude": 1.8,
+      "depth": 83,
+      "lat": 63.604,
+      "lon": -148.69,
+      "place": "18 km SE of Denali Park, Alaska",
+      "time": "2026-12-08T19:09:52.696Z"
+    },
+    {
+      "id": "nc75475461",
+      "magnitude": 0.4,
+      "depth": 2,
+      "lat": 38.847,
+      "lon": -122.848,
+      "place": "11 km NW of The Geysers, CA",
+      "time": "2026-12-08T19:07:11.780Z"
+    },
+    {
+      "id": "aka2026yhhjaj",
+      "magnitude": 2.9,
+      "depth": 52,
+      "lat": 58.749,
+      "lon": -152.376,
+      "place": "72 km SSW of Nanwalek, Alaska",
+      "time": "2026-12-08T18:56:14.344Z"
+    },
+    {
+      "id": "aka2026yhhfhn",
+      "magnitude": 2,
+      "depth": 57,
+      "lat": 59.963,
+      "lon": -151.65,
+      "place": "4 km ENE of Happy Valley, Alaska",
+      "time": "2026-12-08T18:52:00.312Z"
+    },
+    {
+      "id": "aka2026yhhdwg",
+      "magnitude": 1.8,
+      "depth": 63,
+      "lat": 58.851,
+      "lon": -152.955,
+      "place": "81 km SW of Nanwalek, Alaska",
+      "time": "2026-12-08T18:50:45.397Z"
+    },
+    {
+      "id": "aka2026yhhdiq",
+      "magnitude": 1.9,
+      "depth": 114,
+      "lat": 62.983,
+      "lon": -151.143,
+      "place": "57 km NNW of Petersville, Alaska",
+      "time": "2026-12-08T18:49:42.900Z"
+    },
+    {
+      "id": "aka2026yhhbpx",
+      "magnitude": 1.8,
+      "depth": 0,
+      "lat": 62.207,
+      "lon": -150.119,
+      "place": "13 km S of Talkeetna, Alaska",
+      "time": "2026-12-08T18:47:43.746Z"
+    },
+    {
+      "id": "aka2026yhgxbe",
+      "magnitude": 0.6,
+      "depth": 5,
+      "lat": 58.287,
+      "lon": -154.981,
+      "place": "85 km NNW of Karluk, Alaska",
+      "time": "2026-12-08T18:42:29.918Z"
+    },
+    {
+      "id": "nc75475446",
+      "magnitude": 0.7,
+      "depth": 2,
+      "lat": 38.837,
+      "lon": -122.782,
+      "place": "5 km WNW of Cobb, CA",
+      "time": "2026-12-08T18:39:42.920Z"
+    },
+    {
+      "id": "ci41587264",
+      "magnitude": 1.6,
+      "depth": 6,
+      "lat": 36.178,
+      "lon": -118.107,
+      "place": "15 km SW of Olancha, CA",
+      "time": "2026-12-08T18:29:10.840Z"
+    },
+    {
+      "id": "aka2026yhgiyc",
+      "magnitude": 1.1,
+      "depth": 92,
+      "lat": 57.929,
+      "lon": -154.874,
+      "place": "47 km NNW of Karluk, Alaska",
+      "time": "2026-12-08T18:26:26.364Z"
+    },
+    {
+      "id": "nc75475436",
+      "magnitude": 0.7,
+      "depth": 2,
+      "lat": 38.795,
+      "lon": -122.763,
+      "place": "2 km NNW of The Geysers, CA",
+      "time": "2026-12-08T18:18:48.600Z"
+    },
+    {
+      "id": "aka2026yhfzxj",
+      "magnitude": 1.8,
+      "depth": 191,
+      "lat": 58.526,
+      "lon": -156.313,
+      "place": "27 km SE of King Salmon, Alaska",
+      "time": "2026-12-08T18:15:55.663Z"
+    },
+    {
+      "id": "ci41587256",
+      "magnitude": 1.4,
+      "depth": 1,
+      "lat": 34.573,
+      "lon": -119.439,
+      "place": "21 km NNE of Carpinteria, CA",
+      "time": "2026-12-08T18:14:31.940Z"
+    },
+    {
+      "id": "tx2026ydiwen",
+      "magnitude": 2.7,
+      "depth": 5,
+      "lat": 31.652,
+      "lon": -104.457,
+      "place": "58 km S of Whites City, New Mexico",
+      "time": "2026-12-08T18:13:22.766Z"
+    },
+    {
+      "id": "tx2026ydimwp",
+      "magnitude": 2.1,
+      "depth": 8,
+      "lat": 28.78,
+      "lon": -99.037,
+      "place": "13 km SSE of Pearsall, Texas",
+      "time": "2026-12-08T18:02:28.461Z"
+    },
+    {
+      "id": "aka2026yhfddy",
+      "magnitude": 1.4,
+      "depth": 5,
+      "lat": 57.752,
+      "lon": -155.972,
+      "place": "89 km ENE of Ugashik, Alaska",
+      "time": "2026-12-08T17:49:32.526Z"
+    },
+    {
+      "id": "aka2026yhfbcd",
+      "magnitude": 1.8,
+      "depth": 16,
+      "lat": 60.431,
+      "lon": -147.81,
+      "place": "42 km NNE of Chenega, Alaska",
+      "time": "2026-12-08T17:47:09.441Z"
+    },
+    {
+      "id": "hv75082257",
+      "magnitude": 2,
+      "depth": 0,
+      "lat": 19.171,
+      "lon": -155.377,
+      "place": "11 km ESE of Pāhala, Hawaii",
+      "time": "2026-12-08T17:39:09.350Z"
+    },
+    {
+      "id": "hv75082252",
+      "magnitude": 2.6,
+      "depth": 35,
+      "lat": 19.197,
+      "lon": -155.396,
+      "place": "8 km E of Pāhala, Hawaii",
+      "time": "2026-12-08T17:39:03.260Z"
+    },
+    {
+      "id": "ci41587240",
+      "magnitude": 1.9,
+      "depth": 12,
+      "lat": 33.849,
+      "lon": -118.5,
+      "place": "9 km WSW of Manhattan Beach, CA",
+      "time": "2026-12-08T17:22:04.420Z"
+    },
+    {
+      "id": "aka2026yhdsyy",
+      "magnitude": 1,
+      "depth": 5,
+      "lat": 58.279,
+      "lon": -154.95,
+      "place": "84 km NNW of Karluk, Alaska",
+      "time": "2026-12-08T17:07:48.147Z"
+    },
+    {
+      "id": "nc75475421",
+      "magnitude": 2.4,
+      "depth": -1,
+      "lat": 40.132,
+      "lon": -122.699,
+      "place": "28 km WNW of Rancho Tehama Reserve, CA",
+      "time": "2026-12-08T16:45:23.070Z"
+    },
+    {
+      "id": "aka2026yhcour",
+      "magnitude": 1.6,
+      "depth": 102,
+      "lat": 59.45,
+      "lon": -153.31,
+      "place": "58 km SE of Pedro Bay, Alaska",
+      "time": "2026-12-08T16:33:00.861Z"
+    },
+    {
+      "id": "aka2026yhcnac",
+      "magnitude": 1.7,
+      "depth": 6,
+      "lat": 63.168,
+      "lon": -147.667,
+      "place": "69 km ESE of Cantwell, Alaska",
+      "time": "2026-12-08T16:30:56.468Z"
+    },
+    {
+      "id": "hv75082247",
+      "magnitude": 1.8,
+      "depth": 30,
+      "lat": 18.983,
+      "lon": -155.401,
+      "place": "21 km ESE of Naalehu, Hawaii",
+      "time": "2026-12-08T16:19:10.120Z"
+    },
+    {
+      "id": "ci41587216",
+      "magnitude": 2.3,
+      "depth": 9,
+      "lat": 34.002,
+      "lon": -116.867,
+      "place": "9 km N of Banning, CA",
+      "time": "2026-12-08T16:17:18.660Z"
+    },
+    {
+      "id": "nc75475406",
+      "magnitude": 0.8,
+      "depth": 2,
+      "lat": 38.789,
+      "lon": -122.746,
+      "place": "2 km NE of The Geysers, CA",
+      "time": "2026-12-08T16:01:44.600Z"
+    },
+    {
+      "id": "ci41587208",
+      "magnitude": 0.9,
+      "depth": 4,
+      "lat": 35.637,
+      "lon": -117.559,
+      "place": "11 km E of Ridgecrest, CA",
+      "time": "2026-12-08T15:59:11.650Z"
+    },
+    {
+      "id": "aka2026yhbjlk",
+      "magnitude": 2.5,
+      "depth": 13,
+      "lat": 55.384,
+      "lon": -158.359,
+      "place": "76 km SE of Perryville, Alaska",
+      "time": "2026-12-08T15:56:58.257Z"
+    },
+    {
+      "id": "aka2026yhavui",
+      "magnitude": 1.8,
+      "depth": 5,
+      "lat": 57.104,
+      "lon": -156.884,
+      "place": "55 km SE of Ugashik, Alaska",
+      "time": "2026-12-08T15:41:05.908Z"
+    },
+    {
+      "id": "aka2026yhapur",
+      "magnitude": 1.6,
+      "depth": 4,
+      "lat": 61.764,
+      "lon": -150.123,
+      "place": "4 km WNW of Willow, Alaska",
+      "time": "2026-12-08T15:34:11.731Z"
+    },
+    {
+      "id": "pr71541128",
+      "magnitude": 2.3,
+      "depth": 66,
+      "lat": 18.087,
+      "lon": -66.242,
+      "place": "2 km N of Vázquez, Puerto Rico",
+      "time": "2026-12-08T15:28:27.760Z"
+    },
+    {
+      "id": "aka2026yhaetn",
+      "magnitude": 1.4,
+      "depth": 134,
+      "lat": 59.992,
+      "lon": -151.818,
+      "place": "6 km NW of Happy Valley, Alaska",
+      "time": "2026-12-08T15:21:21.616Z"
+    },
+    {
+      "id": "nc75475401",
+      "magnitude": 1.1,
+      "depth": 2,
+      "lat": 38.841,
+      "lon": -122.826,
+      "place": "9 km WNW of Cobb, CA",
+      "time": "2026-12-08T15:20:07.420Z"
+    },
+    {
+      "id": "aka2026ygzzoo",
+      "magnitude": 2.4,
+      "depth": 0,
+      "lat": 58.778,
+      "lon": -153.673,
+      "place": "91 km NNW of Aleneva, Alaska",
+      "time": "2026-12-08T15:15:27.583Z"
+    },
+    {
+      "id": "tx2026ydcyfu",
+      "magnitude": 1.8,
+      "depth": 6,
+      "lat": 31.758,
+      "lon": -104.22,
+      "place": "48 km SSE of Whites City, New Mexico",
+      "time": "2026-12-08T15:14:46.651Z"
+    },
+    {
+      "id": "hv75082212",
+      "magnitude": 1.8,
+      "depth": 37,
+      "lat": 19.004,
+      "lon": -155.403,
+      "place": "19 km ESE of Naalehu, Hawaii",
+      "time": "2026-12-08T15:06:03.170Z"
+    },
+    {
+      "id": "aka2026ygzjok",
+      "magnitude": 2.4,
+      "depth": 18,
+      "lat": 62.154,
+      "lon": -148.057,
+      "place": "44 km NNW of Glacier View, Alaska",
+      "time": "2026-12-08T14:57:00.480Z"
+    },
+    {
+      "id": "ci41587200",
+      "magnitude": 1.7,
+      "depth": 6,
+      "lat": 33.539,
+      "lon": -116.705,
+      "place": "3 km WSW of Anza, CA",
+      "time": "2026-12-08T14:48:29.560Z"
+    },
+    {
+      "id": "nc75475396",
+      "magnitude": 0.8,
+      "depth": 2,
+      "lat": 38.822,
+      "lon": -122.767,
+      "place": "4 km W of Cobb, CA",
+      "time": "2026-12-08T14:46:46.800Z"
+    },
+    {
+      "id": "nn00927956",
+      "magnitude": 1.5,
+      "depth": 7,
+      "lat": 38.511,
+      "lon": -119.512,
+      "place": "3 km W of Walker, California",
+      "time": "2026-12-08T14:31:56.889Z"
+    },
+    {
+      "id": "ci41587192",
+      "magnitude": 2.9,
+      "depth": 13,
+      "lat": 33.85,
+      "lon": -118.493,
+      "place": "8 km WSW of Manhattan Beach, CA",
+      "time": "2026-12-08T14:28:18.680Z"
+    },
+    {
+      "id": "nc75475386",
+      "magnitude": 1.7,
+      "depth": 5,
+      "lat": 36.602,
+      "lon": -121.14,
+      "place": "8 km N of Pinnacles, CA",
+      "time": "2026-12-08T14:22:22.010Z"
+    },
+    {
+      "id": "ci41587184",
+      "magnitude": 1.5,
+      "depth": 7,
+      "lat": 35.765,
+      "lon": -118.028,
+      "place": "22 km SSW of Little Lake, CA",
+      "time": "2026-12-08T14:17:10.860Z"
+    },
+    {
+      "id": "hv75082192",
+      "magnitude": 1.8,
+      "depth": 3,
+      "lat": 19.404,
+      "lon": -155.452,
+      "place": "22 km N of Pāhala, Hawaii",
+      "time": "2026-12-08T14:10:41.730Z"
+    },
+    {
+      "id": "aka2026ygxvdy",
+      "magnitude": 1.7,
+      "depth": 10,
+      "lat": 58.758,
+      "lon": -153.71,
+      "place": "90 km NNW of Aleneva, Alaska",
+      "time": "2026-12-08T14:10:23.870Z"
+    },
+    {
+      "id": "us6000ugz7",
+      "magnitude": 4.5,
+      "depth": 51,
+      "lat": 49.342,
+      "lon": 155.95,
+      "place": "148 km S of Severo-Kuril’sk, Russia",
+      "time": "2026-12-08T14:06:51.794Z"
+    },
+    {
+      "id": "nc75475376",
+      "magnitude": 2.1,
+      "depth": 2,
+      "lat": 38.839,
+      "lon": -122.824,
+      "place": "9 km WNW of Cobb, CA",
+      "time": "2026-12-08T13:56:47.070Z"
+    },
+    {
+      "id": "uu80167321",
+      "magnitude": 1.6,
+      "depth": 2,
+      "lat": 44.384,
+      "lon": -110.584,
+      "place": "51 km SE of West Yellowstone, Montana",
+      "time": "2026-12-08T13:56:04.730Z"
+    },
+    {
+      "id": "nc75475371",
+      "magnitude": 0.6,
+      "depth": 1,
+      "lat": 38.851,
+      "lon": -122.842,
+      "place": "11 km WNW of Cobb, CA",
+      "time": "2026-12-08T13:51:20.410Z"
+    },
+    {
+      "id": "aka2026ygxemd",
+      "magnitude": 1.9,
+      "depth": 40,
+      "lat": 59.879,
+      "lon": -151.218,
+      "place": "14 km W of Fox River, Alaska",
+      "time": "2026-12-08T13:51:11.400Z"
+    },
+    {
+      "id": "ci41587176",
+      "magnitude": 2.3,
+      "depth": 9,
+      "lat": 33.395,
+      "lon": -116.369,
+      "place": "15 km N of Borrego Springs, CA",
+      "time": "2026-12-08T13:28:46.950Z"
+    },
+    {
+      "id": "aka2026ygvxar",
+      "magnitude": 1.8,
+      "depth": 132,
+      "lat": 59.892,
+      "lon": -153.361,
+      "place": "43 km ENE of Pedro Bay, Alaska",
+      "time": "2026-12-08T13:12:34.560Z"
+    },
+    {
+      "id": "ci41587168",
+      "magnitude": 1.4,
+      "depth": 15,
+      "lat": 33.877,
+      "lon": -118.488,
+      "place": "7 km W of Manhattan Beach, CA",
+      "time": "2026-12-08T13:10:10.280Z"
+    },
+    {
+      "id": "tx2026ycypdu",
+      "magnitude": 1.8,
+      "depth": 9,
+      "lat": 31.542,
+      "lon": -104.135,
+      "place": "41 km NW of Toyah, Texas",
+      "time": "2026-12-08T13:04:54.613Z"
+    },
+    {
+      "id": "tx2026ycxxjp",
+      "magnitude": 1.8,
+      "depth": 5,
+      "lat": 31.615,
+      "lon": -104.34,
+      "place": "61 km WNW of Toyah, Texas",
+      "time": "2026-12-08T12:42:43.309Z"
+    },
+    {
+      "id": "hv75082182",
+      "magnitude": 1.7,
+      "depth": 31,
+      "lat": 18.974,
+      "lon": -155.402,
+      "place": "21 km ESE of Naalehu, Hawaii",
+      "time": "2026-12-08T12:42:18.520Z"
+    },
+    {
+      "id": "uw714146571",
+      "magnitude": 1.1,
+      "depth": 16,
+      "lat": 48.56,
+      "lon": -122.62,
+      "place": "5 km N of Anacortes, Washington",
+      "time": "2026-12-08T12:36:49.040Z"
+    },
+    {
+      "id": "us6000ugyz",
+      "magnitude": 2.4,
+      "depth": 5,
+      "lat": 37,
+      "lon": -104.85,
+      "place": "14 km S of Weston, Colorado",
+      "time": "2026-12-08T12:19:27.961Z"
+    },
+    {
+      "id": "aka2026ygtqrb",
+      "magnitude": 1.2,
+      "depth": 102,
+      "lat": 59.873,
+      "lon": -153.002,
+      "place": "62 km E of Pedro Bay, Alaska",
+      "time": "2026-12-08T12:05:25.309Z"
+    },
+    {
+      "id": "aka2026ygtpqd",
+      "magnitude": 1.5,
+      "depth": 13,
+      "lat": 65.04,
+      "lon": -149.737,
+      "place": "21 km SW of Minto, Alaska",
+      "time": "2026-12-08T12:04:11.392Z"
+    },
+    {
+      "id": "us6000ugyx",
+      "magnitude": 4.5,
+      "depth": 325,
+      "lat": -20.714,
+      "lon": -65.293,
+      "place": "11 km SW of Camargo, Bolivia",
+      "time": "2026-12-08T11:59:43.885Z"
+    },
+    {
+      "id": "mb90215528",
+      "magnitude": 0.7,
+      "depth": 5,
+      "lat": 44.715,
+      "lon": -111.807,
+      "place": "47 km NW of Island Park, Idaho",
+      "time": "2026-12-08T11:47:11.020Z"
+    },
+    {
+      "id": "pr71541113",
+      "magnitude": 2.1,
+      "depth": 11,
+      "lat": 18.017,
+      "lon": -66.953,
+      "place": "3 km SSW of Liborio Negron Torres, Puerto Rico",
+      "time": "2026-12-08T11:42:31.710Z"
+    },
+    {
+      "id": "pr71541123",
+      "magnitude": 1.7,
+      "depth": 5,
+      "lat": 18.072,
+      "lon": -66.957,
+      "place": "0 km SSE of Sabana Grande, Puerto Rico",
+      "time": "2026-12-08T11:42:07.770Z"
+    },
+    {
+      "id": "nc75475361",
+      "magnitude": 0.3,
+      "depth": 1,
+      "lat": 38.841,
+      "lon": -122.848,
+      "place": "11 km NW of The Geysers, CA",
+      "time": "2026-12-08T11:28:25.030Z"
+    },
+    {
+      "id": "nc75475356",
+      "magnitude": 1.3,
+      "depth": 1,
+      "lat": 38.823,
+      "lon": -122.786,
+      "place": "5 km W of Cobb, CA",
+      "time": "2026-12-08T11:26:46.250Z"
+    },
+    {
+      "id": "aka2026ygsgdd",
+      "magnitude": 1.9,
+      "depth": 5,
+      "lat": 61.374,
+      "lon": -141.099,
+      "place": "97 km E of McCarthy, Alaska",
+      "time": "2026-12-08T11:23:08.827Z"
+    },
+    {
+      "id": "nc75475351",
+      "magnitude": 0.8,
+      "depth": 2,
+      "lat": 38.832,
+      "lon": -122.812,
+      "place": "8 km NW of The Geysers, CA",
+      "time": "2026-12-08T11:14:04.700Z"
+    },
+    {
+      "id": "nc75475346",
+      "magnitude": 1,
+      "depth": 2,
+      "lat": 38.834,
+      "lon": -122.817,
+      "place": "8 km NW of The Geysers, CA",
+      "time": "2026-12-08T11:13:53.700Z"
+    },
+    {
+      "id": "aka2026ygrxlo",
+      "magnitude": 0.7,
+      "depth": 10,
+      "lat": 60.555,
+      "lon": -152.684,
+      "place": "75 km W of Salamatof, Alaska",
+      "time": "2026-12-08T11:13:08.308Z"
+    },
+    {
+      "id": "nc75475341",
+      "magnitude": 1.4,
+      "depth": 2,
+      "lat": 36.976,
+      "lon": -121.123,
+      "place": "26 km WSW of Los Banos, CA",
+      "time": "2026-12-08T11:09:04.910Z"
+    },
+    {
+      "id": "hv75082157",
+      "magnitude": 1.9,
+      "depth": 31,
+      "lat": 19.262,
+      "lon": -155.374,
+      "place": "12 km ENE of Pāhala, Hawaii",
+      "time": "2026-12-08T11:08:21.970Z"
+    },
+    {
+      "id": "nc75475336",
+      "magnitude": 1.5,
+      "depth": 3,
+      "lat": 36.979,
+      "lon": -121.123,
+      "place": "26 km WSW of Los Banos, CA",
+      "time": "2026-12-08T11:07:54.820Z"
+    },
+    {
+      "id": "us6000ugyu",
+      "magnitude": 4.6,
+      "depth": 10,
+      "lat": 38.256,
+      "lon": 21.293,
+      "place": "17 km S of Neochórion, Greece",
+      "time": "2026-12-08T11:07:27.257Z"
+    },
+    {
+      "id": "ci41587152",
+      "magnitude": 2.1,
+      "depth": 11,
+      "lat": 33.839,
+      "lon": -118.499,
+      "place": "10 km WSW of Hermosa Beach, CA",
+      "time": "2026-12-08T10:50:14.000Z"
+    },
+    {
+      "id": "us6000ugyp",
+      "magnitude": 4.2,
+      "depth": 190,
+      "lat": 37.583,
+      "lon": 72.376,
+      "place": "70 km N of Khandūd, Afghanistan",
+      "time": "2026-12-08T10:50:03.058Z"
+    },
+    {
+      "id": "hv75082137",
+      "magnitude": 1.8,
+      "depth": 0,
+      "lat": 19.256,
+      "lon": -155.444,
+      "place": "6 km NNE of Pāhala, Hawaii",
+      "time": "2026-12-08T10:36:23.460Z"
+    },
+    {
+      "id": "ci41587144",
+      "magnitude": 1.2,
+      "depth": 11,
+      "lat": 33.24,
+      "lon": -116.286,
+      "place": "8 km ESE of Borrego Springs, CA",
+      "time": "2026-12-08T10:29:14.700Z"
+    },
+    {
+      "id": "nc75475321",
+      "magnitude": 1.6,
+      "depth": 3,
+      "lat": 38.754,
+      "lon": -122.725,
+      "place": "4 km SW of Anderson Springs, CA",
+      "time": "2026-12-08T10:24:49.930Z"
+    },
+    {
+      "id": "ci41587136",
+      "magnitude": 1,
+      "depth": 2,
+      "lat": 36.079,
+      "lon": -117.91,
+      "place": "5 km NE of Coso Junction, CA",
+      "time": "2026-12-08T10:20:39.660Z"
+    },
+    {
+      "id": "aka2026ygqahg",
+      "magnitude": 1.8,
+      "depth": 122,
+      "lat": 59.796,
+      "lon": -153.174,
+      "place": "52 km E of Pedro Bay, Alaska",
+      "time": "2026-12-08T10:16:26.862Z"
+    },
+    {
+      "id": "nc75475316",
+      "magnitude": 1.2,
+      "depth": 3,
+      "lat": 38.794,
+      "lon": -122.801,
+      "place": "4 km WNW of The Geysers, CA",
+      "time": "2026-12-08T10:13:12.060Z"
+    },
+    {
+      "id": "aka2026ygpvlu",
+      "magnitude": 3.2,
+      "depth": 80,
+      "lat": 62.67,
+      "lon": -149.698,
+      "place": "32 km NE of Chase, Alaska",
+      "time": "2026-12-08T10:10:52.526Z"
+    },
+    {
+      "id": "ci41587128",
+      "magnitude": 1,
+      "depth": 10,
+      "lat": 33.995,
+      "lon": -116.969,
+      "place": "7 km N of Beaumont, CA",
+      "time": "2026-12-08T10:03:21.920Z"
+    },
+    {
+      "id": "ci41587120",
+      "magnitude": 1.1,
+      "depth": 7,
+      "lat": 33.789,
+      "lon": -116.163,
+      "place": "9 km NNE of Indio, CA",
+      "time": "2026-12-08T10:01:50.550Z"
+    },
+    {
+      "id": "aka2026ygplol",
+      "magnitude": 2.2,
+      "depth": 87,
+      "lat": 59.329,
+      "lon": -153.349,
+      "place": "66 km SE of Pedro Bay, Alaska",
+      "time": "2026-12-08T09:59:21.397Z"
+    },
+    {
+      "id": "aka2026ygpeoi",
+      "magnitude": 2,
+      "depth": 1,
+      "lat": 63.296,
+      "lon": -150.298,
+      "place": "68 km W of Cantwell, Alaska",
+      "time": "2026-12-08T09:51:22.552Z"
+    },
+    {
+      "id": "aka2026ygozlq",
+      "magnitude": 2,
+      "depth": 22,
+      "lat": 60.55,
+      "lon": -150.862,
+      "place": "5 km WNW of Sterling, Alaska",
+      "time": "2026-12-08T09:45:29.622Z"
+    },
+    {
+      "id": "tx2026ycrkfe",
+      "magnitude": 2.2,
+      "depth": 7,
+      "lat": 31.714,
+      "lon": -103.994,
+      "place": "37 km W of Mentone, Texas",
+      "time": "2026-12-08T09:29:43.980Z"
+    },
+    {
+      "id": "nc75475311",
+      "magnitude": 0.8,
+      "depth": 3,
+      "lat": 38.824,
+      "lon": -122.809,
+      "place": "7 km NW of The Geysers, CA",
+      "time": "2026-12-08T09:21:01.070Z"
+    },
+    {
+      "id": "ok2026xzsu",
+      "magnitude": 1.2,
+      "depth": 9,
+      "lat": 35.578,
+      "lon": -96.713,
+      "place": "10 km ESE of Sparks, Oklahoma",
+      "time": "2026-12-08T09:12:48.100Z"
+    },
+    {
+      "id": "ci41587112",
+      "magnitude": 1.6,
+      "depth": 11,
+      "lat": 33.481,
+      "lon": -116.454,
+      "place": "22 km ESE of Anza, CA",
+      "time": "2026-12-08T08:38:52.170Z"
+    },
+    {
+      "id": "ci41587104",
+      "magnitude": 0.9,
+      "depth": 5,
+      "lat": 35.672,
+      "lon": -117.542,
+      "place": "13 km ENE of Ridgecrest, CA",
+      "time": "2026-12-08T08:37:12.920Z"
+    },
+    {
+      "id": "aka2026ygmqkc",
+      "magnitude": 1.6,
+      "depth": 5,
+      "lat": 61.366,
+      "lon": -141.079,
+      "place": "98 km E of McCarthy, Alaska",
+      "time": "2026-12-08T08:35:04.712Z"
+    },
+    {
+      "id": "uw714146551",
+      "magnitude": 2.2,
+      "depth": 68,
+      "lat": 45.992,
+      "lon": -124.982,
+      "place": "79 km W of Cannon Beach, Oregon",
+      "time": "2026-12-08T08:19:47.660Z"
+    },
+    {
+      "id": "nn00927952",
+      "magnitude": 1.6,
+      "depth": 10,
+      "lat": 38.18,
+      "lon": -117.884,
+      "place": "30 km SE of Mina, Nevada",
+      "time": "2026-12-08T08:19:37.055Z"
+    },
+    {
+      "id": "ci41587096",
+      "magnitude": 1.5,
+      "depth": 12,
+      "lat": 33.838,
+      "lon": -118.492,
+      "place": "9 km WSW of Hermosa Beach, CA",
+      "time": "2026-12-08T08:16:18.170Z"
+    },
+    {
+      "id": "nc75475296",
+      "magnitude": 1,
+      "depth": 3,
+      "lat": 38.811,
+      "lon": -122.919,
+      "place": "9 km E of Cloverdale, CA",
+      "time": "2026-12-08T08:14:46.800Z"
+    },
+    {
+      "id": "hv75082112",
+      "magnitude": 1.8,
+      "depth": 37,
+      "lat": 19.202,
+      "lon": -155.396,
+      "place": "8 km E of Pāhala, Hawaii",
+      "time": "2026-12-08T08:11:24.480Z"
+    },
+    {
+      "id": "uw714146541",
+      "magnitude": 2,
+      "depth": 13,
+      "lat": 46.332,
+      "lon": -122.387,
+      "place": "23 km SSE of Mossyrock, Washington",
+      "time": "2026-12-08T08:10:52.310Z"
+    },
+    {
+      "id": "uw714146531",
+      "magnitude": 1.3,
+      "depth": 13,
+      "lat": 46.33,
+      "lon": -122.385,
+      "place": "23 km SSE of Mossyrock, Washington",
+      "time": "2026-12-08T08:10:11.620Z"
+    },
+    {
+      "id": "uu80167316",
+      "magnitude": 1,
+      "depth": 10,
+      "lat": 41.114,
+      "lon": -111.735,
+      "place": "1 km N of Enterprise, Utah",
+      "time": "2026-12-08T08:09:40.800Z"
+    },
+    {
+      "id": "aka2026yglrgi",
+      "magnitude": 2,
+      "depth": 1,
+      "lat": 58.776,
+      "lon": -153.675,
+      "place": "91 km NNW of Aleneva, Alaska",
+      "time": "2026-12-08T08:06:13.350Z"
+    },
+    {
+      "id": "ci41587088",
+      "magnitude": 0.6,
+      "depth": 18,
+      "lat": 33.645,
+      "lon": -116.699,
+      "place": "10 km NNW of Anza, CA",
+      "time": "2026-12-08T08:04:56.620Z"
+    },
+    {
+      "id": "ci41587080",
+      "magnitude": 1.3,
+      "depth": 2,
+      "lat": 34.365,
+      "lon": -116.911,
+      "place": "10 km SSE of Lucerne Valley, CA",
+      "time": "2026-12-08T07:50:35.880Z"
+    },
     {
       "id": "nc75475281",
       "magnitude": 1.1,
@@ -28,15 +1009,6 @@
       "lon": -116.37,
       "place": "10 km N of Borrego Springs, CA",
       "time": "2026-12-08T07:26:43.350Z"
-    },
-    {
-      "id": "aka2026ygkigf",
-      "magnitude": 0.6,
-      "depth": 8,
-      "lat": 60.19,
-      "lon": -153.169,
-      "place": "63 km E of Port Alsworth, Alaska",
-      "time": "2026-12-08T07:25:41.856Z"
     },
     {
       "id": "nc75475271",
@@ -66,13 +1038,22 @@
       "time": "2026-12-08T07:05:12.710Z"
     },
     {
+      "id": "tx2026ycmrbk",
+      "magnitude": 2,
+      "depth": 7,
+      "lat": 32.359,
+      "lon": -102.083,
+      "place": "37 km NW of Stanton, Texas",
+      "time": "2026-12-08T07:03:29.997Z"
+    },
+    {
       "id": "ci41587056",
       "magnitude": 1.1,
       "depth": 11,
-      "lat": 33.33,
-      "lon": -116.248,
-      "place": "14 km NE of Borrego Springs, CA",
-      "time": "2026-12-08T07:00:19.700Z"
+      "lat": 33.328,
+      "lon": -116.242,
+      "place": "15 km ENE of Borrego Springs, CA",
+      "time": "2026-12-08T07:00:19.600Z"
     },
     {
       "id": "aka2026ygjelq",
@@ -112,12 +1093,12 @@
     },
     {
       "id": "hv75082087",
-      "magnitude": 2.1,
-      "depth": 4,
-      "lat": 19.33,
-      "lon": -155.221,
+      "magnitude": 2,
+      "depth": 6,
+      "lat": 19.327,
+      "lon": -155.223,
       "place": "12 km S of Volcano, Hawaii",
-      "time": "2026-12-08T06:40:12.190Z"
+      "time": "2026-12-08T06:40:12.120Z"
     },
     {
       "id": "pr71541093",
@@ -129,15 +1110,6 @@
       "time": "2026-12-08T06:39:09.350Z"
     },
     {
-      "id": "aka2026ygitpn",
-      "magnitude": 0.6,
-      "depth": 24,
-      "lat": 60.027,
-      "lon": -153.183,
-      "place": "58 km ENE of Pedro Bay, Alaska",
-      "time": "2026-12-08T06:38:49.424Z"
-    },
-    {
       "id": "aka2026ygirbj",
       "magnitude": 1.4,
       "depth": 20,
@@ -147,31 +1119,22 @@
       "time": "2026-12-08T06:35:53.342Z"
     },
     {
-      "id": "aka2026ygiiyu",
-      "magnitude": 1.1,
-      "depth": 30,
-      "lat": 60.477,
-      "lon": -152.728,
-      "place": "75 km NW of Ninilchik, Alaska",
-      "time": "2026-12-08T06:26:53.350Z"
+      "id": "tx2026yclmht",
+      "magnitude": 1.8,
+      "depth": 7,
+      "lat": 32.152,
+      "lon": -101.028,
+      "place": "22 km S of Westbrook, Texas",
+      "time": "2026-12-08T06:27:58.215Z"
     },
     {
       "id": "ci41587048",
       "magnitude": 0.7,
       "depth": 10,
-      "lat": 33.3,
-      "lon": -116.772,
+      "lat": 33.301,
+      "lon": -116.773,
       "place": "7 km N of Lake Henshaw, CA",
-      "time": "2026-12-08T06:17:55.190Z"
-    },
-    {
-      "id": "aka2026ygiaoo",
-      "magnitude": 0.8,
-      "depth": 5,
-      "lat": 61.42,
-      "lon": -152.211,
-      "place": "68 km WNW of Beluga, Alaska",
-      "time": "2026-12-08T06:16:52.077Z"
+      "time": "2026-12-08T06:17:55.150Z"
     },
     {
       "id": "aka2026yghuvo",
@@ -255,6 +1218,15 @@
       "time": "2026-12-08T05:06:11.462Z"
     },
     {
+      "id": "ok2026xzkl",
+      "magnitude": 1.4,
+      "depth": 6,
+      "lat": 35.953,
+      "lon": -96.779,
+      "place": "3 km SSW of Cushing, Oklahoma",
+      "time": "2026-12-08T05:00:17.579Z"
+    },
+    {
       "id": "nc75475236",
       "magnitude": 0.2,
       "depth": 1,
@@ -284,11 +1256,11 @@
     {
       "id": "ci41587032",
       "magnitude": 1.6,
-      "depth": 7,
+      "depth": 8,
       "lat": 32.957,
-      "lon": -115.865,
+      "lon": -115.862,
       "place": "24 km WSW of Westmorland, CA",
-      "time": "2026-12-08T04:50:46.880Z"
+      "time": "2026-12-08T04:50:46.920Z"
     },
     {
       "id": "nc75475221",
@@ -438,8 +1410,8 @@
       "id": "ci41587016",
       "magnitude": 0.5,
       "depth": 6,
-      "lat": 33.54,
-      "lon": -116.702,
+      "lat": 33.539,
+      "lon": -116.703,
       "place": "3 km WSW of Anza, CA",
       "time": "2026-12-08T02:13:14.940Z"
     },
@@ -460,6 +1432,15 @@
       "lon": 176.762,
       "place": "278 km ESE of Attu Station, Alaska",
       "time": "2026-12-08T01:44:05.741Z"
+    },
+    {
+      "id": "uw714146521",
+      "magnitude": 0.8,
+      "depth": 1,
+      "lat": 46.852,
+      "lon": -121.76,
+      "place": "23 km ENE of Ashford, Washington",
+      "time": "2026-12-08T01:38:08.230Z"
     },
     {
       "id": "us6000ugx6",
@@ -534,6 +1515,15 @@
       "time": "2026-12-08T01:03:45.602Z"
     },
     {
+      "id": "ci41587000",
+      "magnitude": 0.4,
+      "depth": 14,
+      "lat": 33.671,
+      "lon": -116.748,
+      "place": "8 km SSW of Idyllwild, CA",
+      "time": "2026-12-08T00:54:48.110Z"
+    },
+    {
       "id": "ci41586992",
       "magnitude": 3,
       "depth": 12,
@@ -556,7 +1546,7 @@
       "magnitude": 0.8,
       "depth": 10,
       "lat": 33.298,
-      "lon": -116.77,
+      "lon": -116.772,
       "place": "6 km N of Lake Henshaw, CA",
       "time": "2026-12-08T00:32:11.270Z"
     },
@@ -595,6 +1585,15 @@
       "lon": -151.684,
       "place": "31 km S of Denali National Park, Alaska",
       "time": "2026-12-08T00:01:29.453Z"
+    },
+    {
+      "id": "ci41586976",
+      "magnitude": 0.1,
+      "depth": 6,
+      "lat": 33.535,
+      "lon": -116.709,
+      "place": "4 km SW of Anza, CA",
+      "time": "2026-12-07T23:39:17.420Z"
     },
     {
       "id": "us6000ugw8",
@@ -636,19 +1635,19 @@
       "id": "ci41586960",
       "magnitude": 0.8,
       "depth": 6,
-      "lat": 33.536,
+      "lat": 33.537,
       "lon": -116.708,
       "place": "4 km WSW of Anza, CA",
-      "time": "2026-12-07T23:18:19.120Z"
+      "time": "2026-12-07T23:18:19.130Z"
     },
     {
       "id": "ci41586952",
       "magnitude": 0.9,
-      "depth": 12,
+      "depth": 14,
       "lat": 33.913,
-      "lon": -116.964,
-      "place": "2 km SSE of Beaumont, CA",
-      "time": "2026-12-07T23:13:48.790Z"
+      "lon": -116.961,
+      "place": "2 km SE of Beaumont, CA",
+      "time": "2026-12-07T23:13:48.770Z"
     },
     {
       "id": "aka2026yftuxv",
@@ -676,15 +1675,6 @@
       "lon": -118.198,
       "place": "22 km NNW of Mina, Nevada",
       "time": "2026-12-07T22:26:58.981Z"
-    },
-    {
-      "id": "ok2026xyxl",
-      "magnitude": 2.1,
-      "depth": 4,
-      "lat": 36.193,
-      "lon": -95.848,
-      "place": "8 km S of Owasso, Oklahoma",
-      "time": "2026-12-07T22:25:30.870Z"
     },
     {
       "id": "aka2026yfrpri",
@@ -759,6 +1749,15 @@
       "time": "2026-12-07T20:45:25.760Z"
     },
     {
+      "id": "tx2026ybsbgu",
+      "magnitude": 1.8,
+      "depth": 8,
+      "lat": 28.772,
+      "lon": -99.036,
+      "place": "14 km SSE of Pearsall, Texas",
+      "time": "2026-12-07T20:41:42.338Z"
+    },
+    {
       "id": "ci41586928",
       "magnitude": 0.4,
       "depth": 6,
@@ -817,9 +1816,9 @@
       "magnitude": 2,
       "depth": 11,
       "lat": 33.84,
-      "lon": -118.477,
-      "place": "8 km WSW of Hermosa Beach, CA",
-      "time": "2026-12-07T20:05:15.090Z"
+      "lon": -118.488,
+      "place": "9 km WSW of Hermosa Beach, CA",
+      "time": "2026-12-07T20:05:15.020Z"
     },
     {
       "id": "nc75475071",
@@ -853,9 +1852,9 @@
       "magnitude": 1.2,
       "depth": 8,
       "lat": 33.79,
-      "lon": -116.165,
+      "lon": -116.166,
       "place": "9 km NNE of Indio, CA",
-      "time": "2026-12-07T19:52:16.470Z"
+      "time": "2026-12-07T19:52:16.440Z"
     },
     {
       "id": "aka2026yfneid",
@@ -870,1189 +1869,19 @@
       "id": "ci41586888",
       "magnitude": 0.4,
       "depth": 6,
-      "lat": 33.538,
-      "lon": -116.71,
-      "place": "4 km WSW of Anza, CA",
-      "time": "2026-12-07T19:49:15.090Z"
-    },
-    {
-      "id": "ci41586880",
-      "magnitude": 1.4,
-      "depth": 9,
-      "lat": 34.355,
-      "lon": -117.018,
-      "place": "11 km SSW of Lucerne Valley, CA",
-      "time": "2026-12-07T19:42:03.060Z"
-    },
-    {
-      "id": "hv75081892",
-      "magnitude": 2,
-      "depth": 5,
-      "lat": 20.476,
-      "lon": -155.794,
-      "place": "26 km N of Hāwī, Hawaii",
-      "time": "2026-12-07T19:42:00.340Z"
-    },
-    {
-      "id": "uw714146381",
-      "magnitude": 2.5,
-      "depth": 13,
-      "lat": 46.334,
-      "lon": -122.386,
-      "place": "23 km SSE of Mossyrock, Washington",
-      "time": "2026-12-07T19:40:19.660Z"
-    },
-    {
-      "id": "pr71541078",
-      "magnitude": 3.4,
-      "depth": 34,
-      "lat": 18.076,
-      "lon": -68.115,
-      "place": "62 km ESE of Boca de Yuma, Dominican Republic",
-      "time": "2026-12-07T19:37:14.730Z"
-    },
-    {
-      "id": "ci41586872",
-      "magnitude": 3,
-      "depth": 8,
-      "lat": 34.356,
-      "lon": -117.017,
-      "place": "11 km SSW of Lucerne Valley, CA",
-      "time": "2026-12-07T19:36:47.470Z"
-    },
-    {
-      "id": "nc75475046",
-      "magnitude": 1,
-      "depth": 1,
-      "lat": 38.837,
-      "lon": -122.835,
-      "place": "10 km NW of The Geysers, CA",
-      "time": "2026-12-07T19:26:43.910Z"
-    },
-    {
-      "id": "aka2026yfmcyz",
-      "magnitude": 2.3,
-      "depth": 64,
-      "lat": 60.342,
-      "lon": -151.061,
-      "place": "11 km E of Kasilof, Alaska",
-      "time": "2026-12-07T19:19:56.535Z"
-    },
-    {
-      "id": "nn00927916",
-      "magnitude": 2.8,
-      "depth": 13,
-      "lat": 38.58,
-      "lon": -118.202,
-      "place": "22 km NNW of Mina, Nevada",
-      "time": "2026-12-07T19:15:18.851Z"
-    },
-    {
-      "id": "pr71541063",
-      "magnitude": 3.2,
-      "depth": 35,
-      "lat": 19.147,
-      "lon": -64.754,
-      "place": "90 km N of Cruz Bay, U.S. Virgin Islands",
-      "time": "2026-12-07T19:11:13.890Z"
-    },
-    {
-      "id": "nc75475031",
-      "magnitude": 2.7,
-      "depth": 0,
-      "lat": 36.515,
-      "lon": -121.145,
-      "place": "2 km S of Pinnacles, CA",
-      "time": "2026-12-07T19:10:17.650Z"
-    },
-    {
-      "id": "nc75475026",
-      "magnitude": 1.1,
-      "depth": 2,
-      "lat": 38.756,
-      "lon": -122.713,
-      "place": "3 km SW of Anderson Springs, CA",
-      "time": "2026-12-07T19:09:29.490Z"
-    },
-    {
-      "id": "aka2026yflrfm",
-      "magnitude": 1.2,
-      "depth": 5,
-      "lat": 58.158,
-      "lon": -155.398,
-      "place": "86 km NW of Karluk, Alaska",
-      "time": "2026-12-07T19:06:24.027Z"
-    },
-    {
-      "id": "aka2026yflnzz",
-      "magnitude": 2.2,
-      "depth": 53,
-      "lat": 61.329,
-      "lon": -150.488,
-      "place": "23 km S of Susitna, Alaska",
-      "time": "2026-12-07T19:02:41.550Z"
-    },
-    {
-      "id": "nc75475021",
-      "magnitude": 0.8,
-      "depth": 3,
-      "lat": 38.891,
-      "lon": -122.873,
-      "place": "10 km SSW of Kelseyville, CA",
-      "time": "2026-12-07T18:51:16.960Z"
-    },
-    {
-      "id": "uw714146371",
-      "magnitude": 0.4,
-      "depth": 13,
-      "lat": 46.327,
-      "lon": -122.372,
-      "place": "24 km SSE of Mossyrock, Washington",
-      "time": "2026-12-07T18:45:56.710Z"
-    },
-    {
-      "id": "nc75475016",
-      "magnitude": 1,
-      "depth": 2,
-      "lat": 38.827,
-      "lon": -122.856,
-      "place": "10 km WNW of The Geysers, CA",
-      "time": "2026-12-07T18:44:41.400Z"
-    },
-    {
-      "id": "nc75475011",
-      "magnitude": 0.7,
-      "depth": 2,
-      "lat": 38.8,
-      "lon": -122.773,
-      "place": "3 km NNW of The Geysers, CA",
-      "time": "2026-12-07T18:39:42.770Z"
-    },
-    {
-      "id": "aka2026yfktnc",
-      "magnitude": 4,
-      "depth": 1,
-      "lat": 51.655,
-      "lon": 176.978,
-      "place": "290 km ESE of Attu Station, Alaska",
-      "time": "2026-12-07T18:38:55.962Z"
-    },
-    {
-      "id": "uw714146361",
-      "magnitude": 1.8,
-      "depth": 13,
-      "lat": 46.333,
-      "lon": -122.385,
-      "place": "23 km SSE of Mossyrock, Washington",
-      "time": "2026-12-07T18:35:08.780Z"
-    },
-    {
-      "id": "uu80167296",
-      "magnitude": 1.7,
-      "depth": 5,
-      "lat": 39.072,
-      "lon": -111.507,
-      "place": "18 km ESE of Mayfield, Utah",
-      "time": "2026-12-07T18:33:12.860Z"
-    },
-    {
-      "id": "nc75475006",
-      "magnitude": 1,
-      "depth": 2,
-      "lat": 38.83,
-      "lon": -122.818,
-      "place": "8 km NW of The Geysers, CA",
-      "time": "2026-12-07T18:32:47.650Z"
-    },
-    {
-      "id": "aka2026yfkknp",
-      "magnitude": 2.5,
-      "depth": 7,
-      "lat": 56.247,
-      "lon": -156.558,
-      "place": "114 km E of Chignik, Alaska",
-      "time": "2026-12-07T18:28:35.895Z"
-    },
-    {
-      "id": "aka2026yfkefm",
-      "magnitude": 2.1,
-      "depth": 5,
-      "lat": 63.182,
-      "lon": -151.401,
-      "place": "43 km SSE of Denali National Park, Alaska",
-      "time": "2026-12-07T18:21:25.139Z"
-    },
-    {
-      "id": "aka2026yfjvkr",
-      "magnitude": 1.7,
-      "depth": 80,
-      "lat": 60.764,
-      "lon": -151.754,
-      "place": "26 km WNW of Nikiski, Alaska",
-      "time": "2026-12-07T18:11:14.881Z"
-    },
-    {
-      "id": "aka2026yfjusa",
-      "magnitude": 2.1,
-      "depth": 5,
-      "lat": 56.05,
-      "lon": -158.59,
-      "place": "25 km SSE of Chignik Lake, Alaska",
-      "time": "2026-12-07T18:10:25.670Z"
-    },
-    {
-      "id": "ci41586856",
-      "magnitude": 1.7,
-      "depth": 11,
-      "lat": 36.182,
-      "lon": -118.096,
-      "place": "14 km SW of Olancha, CA",
-      "time": "2026-12-07T18:10:07.990Z"
-    },
-    {
-      "id": "nc75474991",
-      "magnitude": 1,
-      "depth": 3,
-      "lat": 39.249,
-      "lon": -123.108,
-      "place": "8 km ESE of Redwood Valley, CA",
-      "time": "2026-12-07T18:09:37.470Z"
-    },
-    {
-      "id": "ci41586848",
-      "magnitude": 1.5,
-      "depth": 9,
-      "lat": 36.179,
-      "lon": -118.105,
-      "place": "14 km SW of Olancha, CA",
-      "time": "2026-12-07T17:58:35.420Z"
-    },
-    {
-      "id": "aka2026yfjiqa",
-      "magnitude": 2.3,
-      "depth": 82,
-      "lat": 62.919,
-      "lon": -150.172,
-      "place": "52 km N of Chase, Alaska",
-      "time": "2026-12-07T17:56:41.673Z"
-    },
-    {
-      "id": "aka2026yfjeat",
-      "magnitude": 2.1,
-      "depth": 6,
-      "lat": 60.251,
-      "lon": -140.578,
-      "place": "91 km NNW of Yakutat, Alaska",
-      "time": "2026-12-07T17:51:14.015Z"
-    },
-    {
-      "id": "aka2026yfiwjo",
-      "magnitude": 2.4,
-      "depth": 0,
-      "lat": 60.208,
-      "lon": -140.695,
-      "place": "91 km NW of Yakutat, Alaska",
-      "time": "2026-12-07T17:42:19.769Z"
-    },
-    {
-      "id": "nc75474981",
-      "magnitude": 0.7,
-      "depth": 2,
-      "lat": 38.835,
-      "lon": -122.818,
-      "place": "8 km W of Cobb, CA",
-      "time": "2026-12-07T17:28:50.260Z"
-    },
-    {
-      "id": "ci41586840",
-      "magnitude": 1.1,
-      "depth": 6,
-      "lat": 33.533,
-      "lon": -116.709,
-      "place": "4 km SW of Anza, CA",
-      "time": "2026-12-07T17:24:15.560Z"
-    },
-    {
-      "id": "ci41586832",
-      "magnitude": 1.1,
-      "depth": 13,
-      "lat": 33.785,
-      "lon": -116.933,
-      "place": "2 km E of San Jacinto, CA",
-      "time": "2026-12-07T17:19:30.810Z"
-    },
-    {
-      "id": "uu80167291",
-      "magnitude": 2,
-      "depth": 2,
-      "lat": 37.775,
-      "lon": -112.327,
-      "place": "10 km ESE of Panguitch, Utah",
-      "time": "2026-12-07T17:12:44.510Z"
-    },
-    {
-      "id": "hv75081872",
-      "magnitude": 1.8,
-      "depth": 4,
-      "lat": 19.312,
-      "lon": -155.249,
-      "place": "14 km S of Volcano, Hawaii",
-      "time": "2026-12-07T17:04:54.610Z"
-    },
-    {
-      "id": "nc75474966",
-      "magnitude": 1.5,
-      "depth": 2,
-      "lat": 38.829,
-      "lon": -122.816,
-      "place": "8 km NW of The Geysers, CA",
-      "time": "2026-12-07T16:58:09.780Z"
-    },
-    {
-      "id": "aka2026yfhatx",
-      "magnitude": 1.8,
-      "depth": 3,
-      "lat": 63.323,
-      "lon": -150.997,
-      "place": "43 km SE of Denali National Park, Alaska",
-      "time": "2026-12-07T16:47:28.354Z"
-    },
-    {
-      "id": "us6000ugqw",
-      "magnitude": 2.8,
-      "depth": 10,
-      "lat": 42.516,
-      "lon": -111.838,
-      "place": "11 km SW of Grace, Idaho",
-      "time": "2026-12-07T16:45:31.257Z"
-    },
-    {
-      "id": "uu80167281",
-      "magnitude": 2.3,
-      "depth": 5,
-      "lat": 42.522,
-      "lon": -111.856,
-      "place": "11 km WSW of Grace, Idaho",
-      "time": "2026-12-07T16:42:29.080Z"
-    },
-    {
-      "id": "uu80167276",
-      "magnitude": 1.5,
-      "depth": -1,
-      "lat": 38.623,
-      "lon": -112.21,
-      "place": "0 km ESE of Joseph, Utah",
-      "time": "2026-12-07T16:31:33.960Z"
-    },
-    {
-      "id": "aka2026yffqea",
-      "magnitude": 1.5,
-      "depth": 4,
-      "lat": 64.97,
-      "lon": -147.311,
-      "place": "14 km E of Fox, Alaska",
-      "time": "2026-12-07T16:05:15.490Z"
-    },
-    {
-      "id": "nc75474951",
-      "magnitude": 1.9,
-      "depth": 8,
-      "lat": 37.34,
-      "lon": -118.347,
-      "place": "5 km SE of Bishop, CA",
-      "time": "2026-12-07T16:01:31.180Z"
-    },
-    {
-      "id": "nc75474946",
-      "magnitude": 1.7,
-      "depth": 17,
-      "lat": 36.551,
-      "lon": -120.984,
-      "place": "14 km E of Pinnacles, CA",
-      "time": "2026-12-07T15:57:18.220Z"
-    },
-    {
-      "id": "ci41586808",
-      "magnitude": 0.8,
-      "depth": 14,
-      "lat": 33.587,
-      "lon": -116.619,
-      "place": "6 km NE of Anza, CA",
-      "time": "2026-12-07T15:55:08.650Z"
-    },
-    {
-      "id": "uu80167271",
-      "magnitude": 2.3,
-      "depth": 5,
-      "lat": 42.511,
-      "lon": -111.851,
-      "place": "12 km SW of Grace, Idaho",
-      "time": "2026-12-07T15:50:51.180Z"
-    },
-    {
-      "id": "nc75474941",
-      "magnitude": 1.1,
-      "depth": 2,
-      "lat": 38.83,
-      "lon": -122.813,
-      "place": "8 km NW of The Geysers, CA",
-      "time": "2026-12-07T15:50:23.690Z"
-    },
-    {
-      "id": "nc75474936",
-      "magnitude": 1.3,
-      "depth": 2,
-      "lat": 38.829,
-      "lon": -122.814,
-      "place": "8 km NW of The Geysers, CA",
-      "time": "2026-12-07T15:47:43.510Z"
-    },
-    {
-      "id": "us6000ugpw",
-      "magnitude": 2.5,
-      "depth": 10,
-      "lat": 42.513,
-      "lon": -111.838,
-      "place": "11 km SW of Grace, Idaho",
-      "time": "2026-12-07T15:40:00.085Z"
-    },
-    {
-      "id": "hv75081847",
-      "magnitude": 2,
-      "depth": 36,
-      "lat": 19.186,
-      "lon": -155.396,
-      "place": "8 km ESE of Pāhala, Hawaii",
-      "time": "2026-12-07T15:34:11.510Z"
-    },
-    {
-      "id": "ci41586800",
-      "magnitude": 1.2,
-      "depth": 15,
-      "lat": 33.687,
-      "lon": -116.735,
-      "place": "6 km SSW of Idyllwild, CA",
-      "time": "2026-12-07T15:33:07.020Z"
-    },
-    {
-      "id": "us6000ugpu",
-      "magnitude": 4.7,
-      "depth": 10,
-      "lat": 13.03,
-      "lon": 51.058,
-      "place": "122 km NNE of Caluula, Somalia",
-      "time": "2026-12-07T15:23:20.251Z"
-    },
-    {
-      "id": "uw714146291",
-      "magnitude": 0,
-      "depth": 6,
-      "lat": 46.204,
-      "lon": -122.185,
-      "place": "38 km NNE of Amboy, Washington",
-      "time": "2026-12-07T15:21:10.320Z"
-    },
-    {
-      "id": "ci41586784",
-      "magnitude": 2,
-      "depth": 10,
-      "lat": 34.903,
-      "lon": -119.605,
-      "place": "25 km SW of Maricopa, CA",
-      "time": "2026-12-07T15:18:57.020Z"
-    },
-    {
-      "id": "aka2026yfdubr",
-      "magnitude": 1.9,
-      "depth": 114,
-      "lat": 62.903,
-      "lon": -151.267,
-      "place": "52 km NNW of Petersville, Alaska",
-      "time": "2026-12-07T15:16:15.342Z"
-    },
-    {
-      "id": "aka2026yfdxet",
-      "magnitude": 2.5,
-      "depth": 5,
-      "lat": 60.406,
-      "lon": -141.212,
-      "place": "126 km NW of Yakutat, Alaska",
-      "time": "2026-12-07T15:13:23.826Z"
-    },
-    {
-      "id": "aka2026yfdwlp",
-      "magnitude": 1.1,
-      "depth": 5,
-      "lat": 61.325,
-      "lon": -152.116,
-      "place": "59 km WNW of Beluga, Alaska",
-      "time": "2026-12-07T15:12:32.014Z"
-    },
-    {
-      "id": "nc75474921",
-      "magnitude": 0.4,
-      "depth": 2,
-      "lat": 38.844,
-      "lon": -122.847,
-      "place": "11 km NW of The Geysers, CA",
-      "time": "2026-12-07T15:12:18.960Z"
-    },
-    {
-      "id": "us6000ugpr",
-      "magnitude": 4.3,
-      "depth": 35,
-      "lat": 55.605,
-      "lon": 162.662,
-      "place": "70 km S of Ust’-Kamchatsk Staryy, Russia",
-      "time": "2026-12-07T15:06:00.499Z"
-    },
-    {
-      "id": "uu80167261",
-      "magnitude": 1.7,
-      "depth": 6,
-      "lat": 37.761,
-      "lon": -112.324,
-      "place": "11 km SE of Panguitch, Utah",
-      "time": "2026-12-07T15:04:48.380Z"
-    },
-    {
-      "id": "aka2026yfdkna",
-      "magnitude": 2.3,
-      "depth": 90,
-      "lat": 59.903,
-      "lon": -152.887,
-      "place": "60 km WNW of Anchor Point, Alaska",
-      "time": "2026-12-07T14:58:45.702Z"
-    },
-    {
-      "id": "nc75474916",
-      "magnitude": 0.7,
-      "depth": 2,
-      "lat": 38.853,
-      "lon": -122.85,
-      "place": "12 km WNW of Cobb, CA",
-      "time": "2026-12-07T14:55:43.490Z"
-    },
-    {
-      "id": "nc75474911",
-      "magnitude": 2.1,
-      "depth": 1,
-      "lat": 38.848,
-      "lon": -122.845,
-      "place": "11 km WNW of Cobb, CA",
-      "time": "2026-12-07T14:53:10.690Z"
-    },
-    {
-      "id": "nc75474906",
-      "magnitude": 0.8,
-      "depth": 2,
-      "lat": 38.848,
-      "lon": -122.846,
-      "place": "11 km WNW of Cobb, CA",
-      "time": "2026-12-07T14:52:41.840Z"
-    },
-    {
-      "id": "hv75081827",
-      "magnitude": 2,
-      "depth": 3,
-      "lat": 19.297,
-      "lon": -155.493,
-      "place": "10 km N of Pāhala, Hawaii",
-      "time": "2026-12-07T14:52:05.670Z"
-    },
-    {
-      "id": "uw714146281",
-      "magnitude": 1.7,
-      "depth": 18,
-      "lat": 47.636,
-      "lon": -121.857,
-      "place": "4 km ESE of Carnation, Washington",
-      "time": "2026-12-07T14:40:17.960Z"
-    },
-    {
-      "id": "aka2026yfcpxx",
-      "magnitude": 2.3,
-      "depth": 133,
-      "lat": 63.074,
-      "lon": -150.923,
-      "place": "64 km N of Petersville, Alaska",
-      "time": "2026-12-07T14:35:01.225Z"
-    },
-    {
-      "id": "us6000ugi5",
-      "magnitude": 4.5,
-      "depth": 10,
-      "lat": 12.892,
-      "lon": 51.254,
-      "place": "114 km N of Bereeda, Somalia",
-      "time": "2026-12-07T14:34:34.071Z"
-    },
-    {
-      "id": "hv75081822",
-      "magnitude": 2.1,
-      "depth": 30,
-      "lat": 19.202,
-      "lon": -155.376,
-      "place": "10 km E of Pāhala, Hawaii",
-      "time": "2026-12-07T14:28:52.180Z"
-    },
-    {
-      "id": "us6000ugds",
-      "magnitude": 4.4,
-      "depth": 10,
-      "lat": 38.589,
-      "lon": 44.708,
-      "place": "21 km WNW of Khowy, Iran",
-      "time": "2026-12-07T14:24:36.679Z"
-    },
-    {
-      "id": "aka2026yfcbpi",
-      "magnitude": 1.9,
-      "depth": 5,
-      "lat": 66.032,
-      "lon": -149.965,
-      "place": "39 km W of Stevens Village, Alaska",
-      "time": "2026-12-07T14:18:29.544Z"
-    },
-    {
-      "id": "us6000ugd1",
-      "magnitude": 4.5,
-      "depth": 10,
-      "lat": 13.096,
-      "lon": 51.099,
-      "place": "130 km NNE of Caluula, Somalia",
-      "time": "2026-12-07T14:16:56.916Z"
-    },
-    {
-      "id": "aka2026yfblsj",
-      "magnitude": 2.2,
-      "depth": 97,
-      "lat": 60.086,
-      "lon": -152.392,
-      "place": "39 km WNW of Happy Valley, Alaska",
-      "time": "2026-12-07T14:00:30.529Z"
-    },
-    {
-      "id": "nm60506653",
-      "magnitude": 1.9,
-      "depth": 13,
-      "lat": 36.202,
-      "lon": -91.721,
-      "place": "4 km SE of Horseshoe Bend, Arkansas",
-      "time": "2026-12-07T13:38:14.630Z"
-    },
-    {
-      "id": "tx2026ybdyrr",
-      "magnitude": 2.3,
-      "depth": 6,
-      "lat": 31.677,
-      "lon": -104.525,
-      "place": "57 km SSW of Whites City, New Mexico",
-      "time": "2026-12-07T13:36:21.879Z"
-    },
-    {
-      "id": "nc75474891",
-      "magnitude": 1.8,
-      "depth": 5,
-      "lat": 37.64,
-      "lon": -122.045,
-      "place": "3 km E of Hayward, CA",
-      "time": "2026-12-07T13:36:10.400Z"
-    },
-    {
-      "id": "aka2026yfalyg",
-      "magnitude": 2,
-      "depth": 107,
-      "lat": 60.302,
-      "lon": -152.514,
-      "place": "54 km WNW of Ninilchik, Alaska",
-      "time": "2026-12-07T13:30:27.953Z"
-    },
-    {
-      "id": "aka2026yfahpb",
-      "magnitude": 1,
-      "depth": 24,
-      "lat": 61.916,
-      "lon": -148.524,
-      "place": "13 km NNW of Chickaloon, Alaska",
-      "time": "2026-12-07T13:25:25.700Z"
-    },
-    {
-      "id": "us6000ug9m",
-      "magnitude": 5,
-      "depth": 107,
-      "lat": -25.856,
-      "lon": -68.852,
-      "place": "133 km ENE of Diego de Almagro, Chile",
-      "time": "2026-12-07T13:12:14.683Z"
-    },
-    {
-      "id": "nm60506648",
-      "magnitude": 2.1,
-      "depth": 15,
-      "lat": 36.19,
-      "lon": -91.707,
-      "place": "6 km ENE of Franklin, Arkansas",
-      "time": "2026-12-07T13:04:03.050Z"
-    },
-    {
-      "id": "nc75474881",
-      "magnitude": 1.9,
-      "depth": 7,
-      "lat": 37.578,
-      "lon": -118.704,
-      "place": "3 km NW of Toms Place, CA",
-      "time": "2026-12-07T12:50:43.400Z"
-    },
-    {
-      "id": "aka2026yeyvsa",
-      "magnitude": 2.1,
-      "depth": 0,
-      "lat": 66.042,
-      "lon": -149.942,
-      "place": "38 km W of Stevens Village, Alaska",
-      "time": "2026-12-07T12:41:44.402Z"
-    },
-    {
-      "id": "uw714146271",
-      "magnitude": 0.1,
-      "depth": 2,
-      "lat": 46.206,
-      "lon": -122.195,
-      "place": "38 km NNE of Amboy, Washington",
-      "time": "2026-12-07T12:34:19.360Z"
-    },
-    {
-      "id": "us6000ug9i",
-      "magnitude": 4.6,
-      "depth": 147,
-      "lat": 7.043,
-      "lon": 126.47,
-      "place": "2 km ESE of Tarragona, Philippines",
-      "time": "2026-12-07T12:22:31.600Z"
-    },
-    {
-      "id": "us6000ug9g",
-      "magnitude": 4.8,
-      "depth": 104,
-      "lat": -5.63,
-      "lon": 146.592,
-      "place": "100 km ESE of Madang, Papua New Guinea",
-      "time": "2026-12-07T12:14:09.363Z"
-    },
-    {
-      "id": "ci41586760",
-      "magnitude": 0.2,
-      "depth": 6,
       "lat": 33.537,
       "lon": -116.709,
       "place": "4 km WSW of Anza, CA",
-      "time": "2026-12-07T12:13:07.540Z"
+      "time": "2026-12-07T19:49:15.040Z"
     },
     {
-      "id": "nc75474871",
-      "magnitude": 1.2,
-      "depth": 2,
-      "lat": 38.839,
-      "lon": -122.781,
-      "place": "5 km WNW of Cobb, CA",
-      "time": "2026-12-07T12:10:14.490Z"
-    },
-    {
-      "id": "nc75474866",
-      "magnitude": 1.5,
-      "depth": 0,
-      "lat": 37.464,
-      "lon": -118.844,
-      "place": "18 km SW of Toms Place, CA",
-      "time": "2026-12-07T12:01:09.340Z"
-    },
-    {
-      "id": "nc75474861",
-      "magnitude": 1.5,
-      "depth": 2,
-      "lat": 38.828,
-      "lon": -122.82,
-      "place": "8 km NW of The Geysers, CA",
-      "time": "2026-12-07T11:54:10.330Z"
-    },
-    {
-      "id": "nc75474856",
-      "magnitude": 0.8,
-      "depth": 0,
-      "lat": 38.822,
-      "lon": -122.779,
-      "place": "5 km W of Cobb, CA",
-      "time": "2026-12-07T11:52:00.450Z"
-    },
-    {
-      "id": "uu80167256",
-      "magnitude": 0.9,
-      "depth": 6,
-      "lat": 44.815,
-      "lon": -110.674,
-      "place": "18 km S of Mammoth, Wyoming",
-      "time": "2026-12-07T11:49:47.790Z"
-    },
-    {
-      "id": "nc75474851",
-      "magnitude": 0.7,
-      "depth": 2,
-      "lat": 38.83,
-      "lon": -122.814,
-      "place": "8 km NW of The Geysers, CA",
-      "time": "2026-12-07T11:45:49.760Z"
-    },
-    {
-      "id": "us6000ugq8",
-      "magnitude": 3.3,
-      "depth": 10,
-      "lat": 51.69,
-      "lon": 176.994,
-      "place": "290 km ESE of Attu Station, Alaska",
-      "time": "2026-12-07T11:41:53.027Z"
-    },
-    {
-      "id": "nc75474846",
-      "magnitude": 1.5,
-      "depth": 6,
-      "lat": 36.05,
-      "lon": -120.894,
-      "place": "3 km NNE of San Ardo, CA",
-      "time": "2026-12-07T11:30:53.800Z"
-    },
-    {
-      "id": "aka2026yewdzv",
-      "magnitude": 2.3,
-      "depth": 62,
-      "lat": 57.296,
-      "lon": -154.924,
-      "place": "41 km SW of Karluk, Alaska",
-      "time": "2026-12-07T11:21:20.689Z"
-    },
-    {
-      "id": "us6000ugq5",
-      "magnitude": 3.3,
-      "depth": 10,
-      "lat": 50.632,
-      "lon": 177.428,
-      "place": "Rat Islands, Aleutian Islands, Alaska",
-      "time": "2026-12-07T11:13:52.775Z"
-    },
-    {
-      "id": "us6000ug9d",
-      "magnitude": 4.9,
-      "depth": 10,
-      "lat": -13.982,
-      "lon": 165.803,
-      "place": "180 km NW of Port-Olry, Vanuatu",
-      "time": "2026-12-07T11:08:53.405Z"
-    },
-    {
-      "id": "hv75081752",
-      "magnitude": 2,
-      "depth": 35,
-      "lat": 19.186,
-      "lon": -155.395,
-      "place": "9 km ESE of Pāhala, Hawaii",
-      "time": "2026-12-07T11:08:19.360Z"
-    },
-    {
-      "id": "us6000ug99",
-      "magnitude": 4.5,
-      "depth": 115,
-      "lat": -22.144,
-      "lon": -68.542,
-      "place": "52 km NE of Calama, Chile",
-      "time": "2026-12-07T11:01:04.675Z"
-    },
-    {
-      "id": "aka2026yevktv",
-      "magnitude": 2,
-      "depth": 80,
-      "lat": 57.616,
-      "lon": -155.169,
-      "place": "43 km W of Karluk, Alaska",
-      "time": "2026-12-07T10:59:10.291Z"
-    },
-    {
-      "id": "aka2026yevixt",
-      "magnitude": 1.7,
-      "depth": 3,
-      "lat": 61.252,
-      "lon": -141.281,
-      "place": "90 km ESE of McCarthy, Alaska",
-      "time": "2026-12-07T10:57:02.727Z"
-    },
-    {
-      "id": "aka2026yevday",
-      "magnitude": 2.1,
-      "depth": 48,
-      "lat": 62.19,
-      "lon": -149.688,
-      "place": "9 km ENE of Susitna North, Alaska",
-      "time": "2026-12-07T10:50:34.024Z"
-    },
-    {
-      "id": "ci41586752",
-      "magnitude": 0.8,
-      "depth": 14,
-      "lat": 34.085,
-      "lon": -117.286,
-      "place": "3 km ENE of Colton, CA",
-      "time": "2026-12-07T10:42:56.520Z"
-    },
-    {
-      "id": "nn00927910",
-      "magnitude": 2.2,
-      "depth": 3,
-      "lat": 38.458,
-      "lon": -116.508,
-      "place": "76 km NE of Tonopah, Nevada",
-      "time": "2026-12-07T10:41:44.609Z"
-    },
-    {
-      "id": "ci41586744",
-      "magnitude": 1,
-      "depth": 13,
-      "lat": 34.073,
-      "lon": -116.774,
-      "place": "17 km N of Cabazon, CA",
-      "time": "2026-12-07T10:34:43.520Z"
-    },
-    {
-      "id": "aka2026yeupng",
-      "magnitude": 1.9,
-      "depth": 84,
-      "lat": 62.308,
-      "lon": -151.211,
-      "place": "31 km SW of Petersville, Alaska",
-      "time": "2026-12-07T10:34:39.398Z"
-    },
-    {
-      "id": "nc75474841",
-      "magnitude": 1.3,
-      "depth": 3,
-      "lat": 38.808,
-      "lon": -122.794,
-      "place": "5 km NW of The Geysers, CA",
-      "time": "2026-12-07T10:32:40.040Z"
-    },
-    {
-      "id": "uu80167251",
-      "magnitude": 1.5,
-      "depth": 2,
-      "lat": 44.322,
-      "lon": -110.842,
-      "place": "43 km SSE of West Yellowstone, Montana",
-      "time": "2026-12-07T10:10:33.730Z"
-    },
-    {
-      "id": "uu80167246",
-      "magnitude": 1.3,
-      "depth": 6,
-      "lat": 44.314,
-      "lon": -110.84,
-      "place": "44 km SSE of West Yellowstone, Montana",
-      "time": "2026-12-07T10:07:01.590Z"
-    },
-    {
-      "id": "nn00927909",
-      "magnitude": 1.5,
-      "depth": 7,
-      "lat": 38.455,
-      "lon": -116.502,
-      "place": "76 km NE of Tonopah, Nevada",
-      "time": "2026-12-07T09:57:24.301Z"
-    },
-    {
-      "id": "us6000ug8x",
-      "magnitude": 4.2,
-      "depth": 201,
-      "lat": 55.428,
-      "lon": 159.832,
-      "place": "23 km SSE of Atlasovo, Russia",
-      "time": "2026-12-07T09:48:56.307Z"
-    },
-    {
-      "id": "ci41586728",
-      "magnitude": 1.8,
+      "id": "mb90215438",
+      "magnitude": 0.5,
       "depth": 11,
-      "lat": 33.882,
-      "lon": -118.446,
-      "place": "3 km W of Manhattan Beach, CA",
-      "time": "2026-12-07T09:42:19.250Z"
-    },
-    {
-      "id": "us6000ug8w",
-      "magnitude": 4.3,
-      "depth": 527,
-      "lat": -23.818,
-      "lon": -179.878,
-      "place": "south of the Fiji Islands",
-      "time": "2026-12-07T09:41:05.833Z"
-    },
-    {
-      "id": "pr71541048",
-      "magnitude": 2.4,
-      "depth": 9,
-      "lat": 17.977,
-      "lon": -66.848,
-      "place": "3 km WSW of Indios, Puerto Rico",
-      "time": "2026-12-07T09:33:54.320Z"
-    },
-    {
-      "id": "aka2026yeritc",
-      "magnitude": 2.6,
-      "depth": 2,
-      "lat": 57.04,
-      "lon": -153.892,
-      "place": "20 km ENE of Akhiok, Alaska",
-      "time": "2026-12-07T08:56:53.171Z"
-    },
-    {
-      "id": "nn00927907",
-      "magnitude": 1.9,
-      "depth": 2,
-      "lat": 38.505,
-      "lon": -116.48,
-      "place": "81 km NE of Tonopah, Nevada",
-      "time": "2026-12-07T08:51:48.607Z"
-    },
-    {
-      "id": "tx2026yaulcz",
-      "magnitude": 2.1,
-      "depth": 7,
-      "lat": 28.847,
-      "lon": -98.943,
-      "place": "15 km ESE of Pearsall, Texas",
-      "time": "2026-12-07T08:48:59.788Z"
-    },
-    {
-      "id": "aka2026yerbrd",
-      "magnitude": 1.4,
-      "depth": 34,
-      "lat": 61.172,
-      "lon": -141.125,
-      "place": "100 km ESE of McCarthy, Alaska",
-      "time": "2026-12-07T08:48:43.345Z"
-    },
-    {
-      "id": "ci41586720",
-      "magnitude": 0.7,
-      "depth": 9,
-      "lat": 32.901,
-      "lon": -116.262,
-      "place": "27 km ENE of Pine Valley, CA",
-      "time": "2026-12-07T08:41:09.210Z"
-    },
-    {
-      "id": "tx2026yaudyu",
-      "magnitude": 2.1,
-      "depth": 8,
-      "lat": 31.62,
-      "lon": -104.283,
-      "place": "57 km NW of Toyah, Texas",
-      "time": "2026-12-07T08:40:48.175Z"
-    },
-    {
-      "id": "nc75474806",
-      "magnitude": 1.7,
-      "depth": 5,
-      "lat": 37.252,
-      "lon": -121.631,
-      "place": "14 km N of Morgan Hill, CA",
-      "time": "2026-12-07T08:36:49.580Z"
-    },
-    {
-      "id": "aka2026yeqnpu",
-      "magnitude": 1.2,
-      "depth": 5,
-      "lat": 65.038,
-      "lon": -149.906,
-      "place": "28 km WSW of Minto, Alaska",
-      "time": "2026-12-07T08:32:31.039Z"
-    },
-    {
-      "id": "nn00927905",
-      "magnitude": 1.9,
-      "depth": 4,
-      "lat": 38.439,
-      "lon": -116.567,
-      "place": "71 km NE of Tonopah, Nevada",
-      "time": "2026-12-07T08:29:52.484Z"
-    },
-    {
-      "id": "aka2026yeqeyh",
-      "magnitude": 2.7,
-      "depth": 10,
-      "lat": 61.645,
-      "lon": -147.71,
-      "place": "18 km S of Glacier View, Alaska",
-      "time": "2026-12-07T08:22:32.113Z"
-    },
-    {
-      "id": "aka2026yepuqv",
-      "magnitude": 2.5,
-      "depth": 142,
-      "lat": 63.944,
-      "lon": -149.749,
-      "place": "32 km WSW of Ferry, Alaska",
-      "time": "2026-12-07T08:10:41.379Z"
-    },
-    {
-      "id": "aka2026yepqcj",
-      "magnitude": 1.7,
-      "depth": 5,
-      "lat": 62.66,
-      "lon": -152.12,
-      "place": "71 km WNW of Petersville, Alaska",
-      "time": "2026-12-07T08:05:23.534Z"
-    },
-    {
-      "id": "ci41586712",
-      "magnitude": 0.9,
-      "depth": 9,
-      "lat": 34.192,
-      "lon": -116.958,
-      "place": "7 km SW of Big Bear Lake, CA",
-      "time": "2026-12-07T08:01:53.640Z"
-    },
-    {
-      "id": "aka2026yepili",
-      "magnitude": 3.7,
-      "depth": 2,
-      "lat": 51.718,
-      "lon": 176.616,
-      "place": "265 km ESE of Attu Station, Alaska",
-      "time": "2026-12-07T07:57:21.410Z"
-    },
-    {
-      "id": "uw714146261",
-      "magnitude": 1.6,
-      "depth": 27,
-      "lat": 47.478,
-      "lon": -122.38,
-      "place": "2 km WNW of Burien, Washington",
-      "time": "2026-12-07T07:52:00.030Z"
-    },
-    {
-      "id": "nc75474801",
-      "magnitude": 0.4,
-      "depth": 2,
-      "lat": 38.841,
-      "lon": -122.823,
-      "place": "9 km WNW of Cobb, CA",
-      "time": "2026-12-07T07:51:49.290Z"
-    },
-    {
-      "id": "nc75474796",
-      "magnitude": 1.1,
-      "depth": 0,
-      "lat": 38.806,
-      "lon": -122.789,
-      "place": "4 km NW of The Geysers, CA",
-      "time": "2026-12-07T07:40:55.630Z"
+      "lat": 44.774,
+      "lon": -111.262,
+      "place": "5 km W of Hebgen Lake Estates, Montana",
+      "time": "2026-12-07T19:48:26.570Z"
     }
   ]
 }
